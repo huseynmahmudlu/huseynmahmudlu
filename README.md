@@ -13,8 +13,4 @@ frontend on Linux.
 - **Cloud and IaC:** AWS (EC2, VPC, S3, IAM, CodePipeline, CodeBuild), Terraform with S3 remote state and locking
 - **Deploy and operations:** Java and Node.js deployments, Docker, MySQL backups, release checklists, incident response and postmortems
 
-**Repos**
-
-- [terraform-aws-codepipeline](https://github.com/huseynmahmudlu/terraform-aws-codepipeline): AWS VPC with Terraform, deployed by CodePipeline
-
 [LinkedIn](https://www.linkedin.com/in/huseyn-mahmudlu)
