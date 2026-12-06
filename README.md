@@ -14,4 +14,4 @@ when they break.
 
 **Learning now:** GitHub Actions, monitoring, backups
 
-[LinkedIn](https://www.linkedin.com/in/huseyn-mahmudlu-b1131b373)
+[LinkedIn](https://www.linkedin.com/in/huseyn-mahmudlu)
