@@ -10,8 +10,6 @@ when they break.
 
 - [terraform-aws-codepipeline](https://github.com/huseynmahmudlu/terraform-aws-codepipeline): AWS VPC with Terraform, deployed by CodePipeline
 
-**Certs:** Oracle Cloud Infrastructure Foundations Associate · RHCSA (in progress)
-
 **Tools:** Linux, Bash, nginx, systemd, Docker, MySQL, Let's Encrypt, Terraform, AWS, Git
 
 **Learning now:** GitHub Actions, monitoring, backups
